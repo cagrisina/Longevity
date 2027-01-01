@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="description" content="Markette barkodu okut, ürünün sağlığına etkisini saniyeler içinde gör. Puan, artı-eksiler ve daha iyi alternatifler." />
+  <meta name="theme-color" content="#F5F4EF" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0E1113" media="(prefers-color-scheme: dark)" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Longevity" />
+  <title>Longevity — Rafta ne var?</title>
+
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="./static/icons/icon.svg" />
+  <link rel="apple-touch-icon" href="./static/icons/apple-touch-icon.png" />
+
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("lg_theme");
+        if (t !== "dark" && t !== "light") {
+          t = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+        document.documentElement.dataset.theme = t;
+      } catch (e) { document.documentElement.dataset.theme = "light"; }
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./static/styles.css?v=9" />
+</head>
+
+<body>
+  <!-- ===== Icon sprite ===== -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V9.5"/></symbol>
+      <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+      <symbol id="i-scan" viewBox="0 0 24 24"><path d="M4 8V6a2 2 0 0 1 2-2h2"/><path d="M16 4h2a2 2 0 0 1 2 2v2"/><path d="M20 16v2a2 2 0 0 1-2 2h-2"/><path d="M8 20H6a2 2 0 0 1-2-2v-2"/><path d="M8 8v8"/><path d="M11 8v8"/><path d="M14 8v8"/><path d="M17 8v8"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+      <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.5L5 21V4a1 1 0 0 1 1-1Z"/></symbol>
+      <symbol id="i-back" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+      <symbol id="i-chev" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+      <symbol id="i-flash" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></symbol>
+      <symbol id="i-keyboard" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+      <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></symbol>
+      <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 16v-4"/><path d="M12 8h.01"/></symbol>
+      <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6"/></symbol>
+      <symbol id="i-share" viewBox="0 0 24 24"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7"/><path d="m16 6-4-4-4 4"/><path d="M12 2v13"/></symbol>
+      <symbol id="i-swap" viewBox="0 0 24 24"><path d="m16 3 4 4-4 4"/><path d="M20 7H4"/><path d="m8 21-4-4 4-4"/><path d="M4 17h16"/></symbol>
+      <symbol id="i-plate" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></symbol>
+      <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/></symbol>
+      <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6.3 6.3l2.5 2.5M15.2 15.2l2.5 2.5M6.3 17.7l2.5-2.5M15.2 8.8l2.5-2.5"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></symbol>
+      <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></symbol>
+      <symbol id="i-table" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 4v16"/></symbol>
+      <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h16M7 12h10M10 18h4"/></symbol>
+      <symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6"/><path d="M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7 15h10"/></symbol>
+      <symbol id="i-logo" viewBox="0 0 32 32"><path d="M16 4c6 3.4 9.5 8.6 9.5 14 0 5.8-4.2 10-9.5 10S6.5 23.8 6.5 18C6.5 12.6 10 7.4 16 4Z"/><path d="M16 28V13"/><path d="m16 18.5 4.5-3.5"/><path d="m16 23-4.5-3.5"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="skip-link" href="#view">İçeriğe geç</a>
+
+  <!-- ===== Desktop / top bar ===== -->
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#/" aria-label="Longevity ana sayfa">
+        <span class="brand-mark"><svg><use href="#i-logo"/></svg></span>
+        <span class="brand-name">Longevity</span>
+      </a>
+
+      <div class="topbar-context" id="topbarContext"></div>
+
+      <nav class="topnav" aria-label="Ana menü">
+        <a href="#/" data-nav="home">Ana Sayfa</a>
+        <a href="#/kesfet" data-nav="kesfet">Keşfet</a>
+        <a href="#/tablo" data-nav="tablo">Tablo</a>
+        <a href="#/gecmis" data-nav="gecmis">Geçmiş</a>
+        <a href="#/listem" data-nav="listem">Listem</a>
+        <a href="#/hakkinda" data-nav="hakkinda">Nasıl çalışır?</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <a href="#/tablo" data-nav="tablo" class="btn-tablo-mobile" aria-label="Tablo görünümü">
+          <svg class="ic ic-sm"><use href="#i-table"/></svg><span>Tablo</span>
+        </a>
+        <button class="icon-btn" type="button" data-action="theme" aria-label="Temayı değiştir">
+          <svg class="ic"><use href="#i-moon"/></svg>
+        </button>
+        <button class="btn btn-primary btn-scan-desktop" type="button" data-action="scan">
+          <svg class="ic"><use href="#i-scan"/></svg><span>Barkod Tara</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="view" class="view" tabindex="-1"></main>
+
+  <!-- ===== Mobile bottom navigation ===== -->
+  <nav class="tabbar" aria-label="Alt menü">
+    <a href="#/" data-nav="home" class="tab"><svg class="ic"><use href="#i-home"/></svg><span>Ana Sayfa</span></a>
+    <a href="#/kesfet" data-nav="kesfet" class="tab"><svg class="ic"><use href="#i-compass"/></svg><span>Keşfet</span></a>
+    <button type="button" class="tab tab-scan" data-action="scan" aria-label="Barkod tara">
+      <span class="tab-scan-btn"><svg class="ic"><use href="#i-scan"/></svg></span>
+      <span>Tara</span>
+    </button>
+    <a href="#/gecmis" data-nav="gecmis" class="tab"><svg class="ic"><use href="#i-clock"/></svg><span>Geçmiş</span></a>
+    <a href="#/listem" data-nav="listem" class="tab"><svg class="ic"><use href="#i-bookmark"/></svg><span>Listem</span></a>
+  </nav>
+
+  <!-- ===== Scanner ===== -->
+  <div class="scanner" id="scanner" hidden role="dialog" aria-modal="true" aria-label="Barkod tarayıcı">
+    <video id="scanVideo" class="scanner-video" playsinline muted></video>
+    <div class="scanner-mask" aria-hidden="true">
+      <div class="scanner-window">
+        <span class="corner tl"></span><span class="corner tr"></span>
+        <span class="corner bl"></span><span class="corner br"></span>
+        <span class="laser"></span>
+      </div>
+    </div>
+
+    <div class="scanner-top">
+      <button class="glass-btn" type="button" data-action="scan-close" aria-label="Kapat"><svg class="ic"><use href="#i-x"/></svg></button>
+      <div class="scanner-title">Barkodu çerçeveye hizala</div>
+      <button class="glass-btn" type="button" id="torchBtn" hidden aria-label="Fener"><svg class="ic"><use href="#i-flash"/></svg></button>
+    </div>
+
+    <div class="scanner-status" id="scanStatus" aria-live="polite"></div>
+
+    <div class="scanner-bottom">
+      <form class="manual-form" id="manualForm" autocomplete="off">
+        <svg class="ic"><use href="#i-keyboard"/></svg>
+        <input id="manualCode" inputmode="numeric" pattern="[0-9]*" placeholder="Barkod numarasını yaz" aria-label="Barkod numarası" />
+        <button type="submit" class="btn btn-light btn-sm">Bul</button>
+      </form>
+    </div>
+
+    <div class="scanner-sheet" id="scanSheet" hidden></div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>window.LONGEVITY_STATIC = true;</script>
+  <script src="./static/app.js?v=9"></script>
+</body>
+</html>
